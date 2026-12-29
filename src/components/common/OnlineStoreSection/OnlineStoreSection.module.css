@@ -37,6 +37,7 @@
 }
 
 .cat {
+    position: relative;
     display: block;
     width: min(70%, 220px);
     margin: 0 auto 26px;
@@ -214,4 +215,79 @@
     background: transparent;
     color: inherit;
     padding: 12px;
+}
+
+.keys, .burst {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    font: 400 16px/1 var(--font-logo);
+    letter-spacing: .06em;
+    color: #a7431e;
+    text-shadow: 0 0 4px white, 0 0 8px white;
+}
+
+.keys span, .burst span {
+    position: absolute;
+    left: 24%;
+    top: 82%;
+    opacity: 0;
+    --drift: -48px;
+    --tilt: -14deg;
+}
+
+.keys span:nth-child(even), .burst span:last-child {
+    left: 69%;
+    --drift: 44px;
+    --tilt: 14deg;
+}
+
+.keys span:nth-child(2) { animation-delay: 3s; }
+.keys span:nth-child(3) { animation-delay: 6s; }
+.keys span:nth-child(4) { animation-delay: 9s; }
+
+.burst span:nth-child(2) {
+    left: 13%;
+    top: 88%;
+    animation-delay: 110ms;
+    font-size: 13px;
+}
+
+.burst span:last-child { animation-delay: 60ms; }
+
+.paw {
+    display: block;
+    width: 34px;
+    height: 28px;
+    margin: 0 auto 14px;
+    background: #bf5225;
+    mask: url("/home/experience/pow.svg") center / contain no-repeat;
+    transform: rotate(12deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .keys span { animation: typing 12s linear infinite; }
+    .burst span { animation: scatter 1s ease-out; }
+    .dialog[open] .paw { animation: stamp 360ms ease-out; }
+}
+
+.cat:has(.burst) .keys, .cat:has(+ .dialog[open]) .keys {
+    visibility: hidden;
+}
+
+@keyframes typing {
+    0% { opacity: 0; transform: scale(.65); }
+    2%, 10% { opacity: 1; }
+    15%, 100% { opacity: 0; transform: translate(var(--drift), -72px) rotate(var(--tilt)); }
+}
+
+@keyframes scatter {
+    0% { opacity: 0; transform: scale(.6); }
+    15%, 65% { opacity: 1; }
+    100% { opacity: 0; transform: translate(var(--drift), -92px) rotate(var(--tilt)); }
+}
+
+@keyframes stamp {
+    0% { opacity: 0; transform: scale(1.6) rotate(-8deg); }
+    60% { opacity: 1; transform: scale(.9) rotate(12deg); }
 }

@@ -21,7 +21,7 @@ rg --no-filename -o \
   '[ぁ-んァ-ン一-龯々〆〤ー・「」『』（）［］【】、。！？〜…]' \
   src > /tmp/nikukyu-shirokuma.txt
 
-printf '\nhair salonにくきゅうチョキ\n' >> /tmp/nikukyu-shirokuma.txt
+printf '\nhair salonにくきゅうチョキasdfz29にゃ?jk\n' >> /tmp/nikukyu-shirokuma.txt
 
 pyftsubset resources/001Shirokuma-Regular.woff2 \
   --output-file=public/fonts/001Shirokuma-Regular-subset.woff2 \
@@ -30,12 +30,12 @@ pyftsubset resources/001Shirokuma-Regular.woff2 \
   --layout-features='*'
 ```
 
-2つ目のコマンドでは、ロゴの `hair salon にくきゅう` と、ソースコードの自動抽出では漏れる可能性がある文字を追加しています。新たにShirokumaで表示する文字があれば、`チョキ` の後ろに追記してください。
+2つ目のコマンドでは、猫のタイピング演出とロゴの `hair salon にくきゅう` と、ソースコードの自動抽出では漏れる可能性がある文字を追加しています。新たにShirokumaで表示する文字があれば、`チョキ` の後ろに追記してください。
 
 例: `わんこ` も追加する場合
 
 ```sh
-printf '\nhair salonScrollにくきゅうチョキわんこ\n' >> /tmp/nikukyu-shirokuma.txt
+printf '\nhair salonScrollにくきゅうチョキasdfz29にゃ?jkわんこ\n' >> /tmp/nikukyu-shirokuma.txt
 ```
 
 ## 確認
