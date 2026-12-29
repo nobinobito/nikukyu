@@ -1,0 +1,16 @@
+export const photos = [
+  {src: "/home/salon-gallery/styling-chair-mirror-and-greenery.webp", alt: "グリーンの奥に見える鏡とカットチェア"},
+  {src: "/home/salon-gallery/round-nikukyu-sign.webp", alt: "にくきゅうの丸い看板"},
+  {src: "/home/salon-gallery/shampoo-chair-through-pink-arch.webp", alt: "ピンクのアーチに囲まれたシャンプー台"},
+  {src: "/home/salon-gallery/glass-storefront.webp", alt: "通りに面したガラス張りの入口"},
+  {src: "/home/salon-gallery/window-plant-and-pink-wall.webp", alt: "窓辺の観葉植物とピンクの壁"},
+  {src: "/home/salon-gallery/sunlit-styling-station.webp", alt: "やわらかな光が入るカットスペース"},
+  {src: "/home/salon-gallery/styling-station-through-white-arch.webp", alt: "白いアーチ越しに見えるセット面とグリーン"},
+  {src: "/home/salon-gallery/salon-interior-from-styling-station.webp", alt: "カットスペースから見た店内"},
+  {src: "/home/salon-gallery/pink-wall-and-white-arch.webp", alt: "ピンクの壁と白いアーチが続く店内"},
+  {src: "/home/salon-gallery/arched-hallway-with-plants.webp", alt: "アーチが続くピンクの通路"},
+  {src: "/home/salon-gallery/shampoo-chair-and-basin.webp", alt: "シャンプー台と丸い鏡"},
+  {src: "/home/salon-gallery/wooden-door-and-potted-plant.webp", alt: "木目の扉と鉢植え"},
+  {src: "/home/salon-gallery/round-mirror-and-washbasin.webp", alt: "丸い鏡と手洗いスペース"},
+  {src: "/home/salon-gallery/small-arched-wall-opening.webp", alt: "ピンクの壁に設けた小さなアーチ窓"},
+];
