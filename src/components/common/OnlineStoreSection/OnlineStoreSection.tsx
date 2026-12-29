@@ -25,18 +25,35 @@ export function OnlineStoreSection() {
             <strong>ご購入にはサロンIDが必要です</strong>
             <p>にくきゅうのサロンIDは、ご来店いただいたお客様に店頭でお知らせしています。</p>
           </div>
-          <details className={styles.guide}>
-            <summary>はじめての方へ　ご購入の流れ</summary>
-            <ol>
-              <li>店頭でカウンセリングを受け、登録カードとサロンIDをお受け取りください。</li>
-              <li>カードの二次元コードから、BEAUTY CITYに無料会員登録します。</li>
-              <li>ログイン後、マイページでにくきゅうを「マイサロン」に登録します。</li>
-              <li>お好きな商品をカートに入れ、ご注文手続きへお進みください。</li>
-            </ol>
-            <a href="https://salon.beauty-city.jp/bc/shop/guide/index.html" target="_blank" rel="noopener noreferrer">
-              公式ご利用ガイドを見る ↗
-            </a>
-          </details>
+          <div className={styles.registration}>
+            <h4>はじめての方へ</h4>
+            <details className={styles.guide} name="registration">
+              <summary>LINEから登録する</summary>
+              <ol>
+                <li>BEAUTY CITYの公式LINEアカウントを友だちに追加します。</li>
+                <li>トーク画面下のメニューで「マイサロン登録」をタップし、店頭でお知らせしたサロンIDを入力します。</li>
+                <li>トークに届いたリンクを開き、新規会員登録をします。</li>
+              </ol>
+              <a href="https://lin.ee/tI7dPCTd" target="_blank" rel="noopener noreferrer">
+                BEAUTY CITYを友だち追加 ↗
+              </a>
+            </details>
+            <details className={styles.guide} name="registration">
+              <summary>Webから登録する</summary>
+              <ol>
+                <li>
+                  <a href="https://salon.beauty-city.jp/bc/shop/interim/index.html" target="_blank" rel="noopener noreferrer">
+                    新規会員登録はこちら（無料） ↗
+                  </a>
+                </li>
+                <li>ログイン後、マイページでにくきゅうを「マイサロン」に登録します。</li>
+              </ol>
+              <a href="https://salon.beauty-city.jp/bc/shop/guide/index.html" target="_blank" rel="noopener noreferrer">
+                公式ご利用ガイドを見る ↗
+              </a>
+            </details>
+          </div>
+          <p>登録がお済みの方は、BEAUTY CITYにログインし、お好きな商品をカートに入れてご注文ください。</p>
           <a className={styles.shop} href="https://salon.beauty-city.jp/bc/shop/" target="_blank" rel="noopener noreferrer">
             BEAUTY CITYへ <span aria-hidden="true">↗</span>
           </a>
