@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { siteUrl } from "./siteMetadata";
+import { eyelashUrl, siteUrl } from "./siteMetadata";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -9,5 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
+    { url: eyelashUrl },
   ];
 }

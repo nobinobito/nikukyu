@@ -1,3 +1,4 @@
+import {EyelashSection} from "@/features/home/sections/EyelashSection/EyelashSection";
 import {DesktopFamilyGallery} from "@/components/layout/DesktopFamilyGallery/DesktopFamilyGallery";
 import {DesktopMenu} from "@/components/layout/DesktopMenu/DesktopMenu";
 import {FixedReservationBar} from "@/components/layout/FixedReservationBar/FixedReservationBar";
@@ -36,6 +37,7 @@ export function HomePage() {
           <MenuSection/>
           <SalonProductsSection/>
           <OnlineStoreSection/>
+          <EyelashSection/>
           <PaymentsSection/>
           <SalonInformationSection/>
           <ReservationGuideSection/>

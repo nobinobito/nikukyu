@@ -7,13 +7,13 @@ import styles from "./IntroMessageOverlay.module.css";
 const DISPLAY_DURATION_MS = 3000;
 const FADE_DURATION_MS = 700;
 
-const introLines = [
+const defaultLines = [
   "１席だけの",
   "貸し切りヘアサロン",
   "にんげんのびようしつです",
 ] as const;
 
-export function IntroMessageOverlay() {
+export function IntroMessageOverlay({ lines = defaultLines }: { lines?: readonly string[] }) {
   const [phase, setPhase] = useState<"visible" | "fading" | "hidden">("visible");
   const { completeIntro } = useHomePageContext();
 
@@ -47,7 +47,7 @@ export function IntroMessageOverlay() {
   return (
     <div className={`${styles.overlay} ${phase === "fading" ? styles.overlayFading : ""}`}>
       <div className={styles.inner}>
-        {introLines.map((line, index) => (
+        {lines.map((line, index) => (
           <p
             key={line}
             className={styles.line}
