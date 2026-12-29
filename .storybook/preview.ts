@@ -8,9 +8,9 @@ import {
 import "../src/app/globals.css";
 
 const storybookFontVars = {
-  "--font-body": "var(--font-noto-sans-jp), system-ui, sans-serif",
+  "--font-body": "var(--font-zen-maru-gothic), system-ui, sans-serif",
   "--font-heading-en": "var(--font-barlow-condensed), sans-serif",
-  "--font-logo": "var(--font-shirokuma), var(--font-noto-sans-jp), sans-serif",
+  "--font-logo": "var(--font-shirokuma), var(--font-zen-maru-gothic), sans-serif",
 } as CSSProperties;
 
 const preview: Preview = {
