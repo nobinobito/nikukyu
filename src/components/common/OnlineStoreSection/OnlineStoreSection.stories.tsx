@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { OnlineStoreSection } from "./OnlineStoreSection";
 
 const meta = {
-  title: "Features/Home/Sections/OnlineStoreSection",
+  title: "Components/Common/OnlineStoreSection",
   component: OnlineStoreSection,
   parameters: {
     layout: "fullscreen",

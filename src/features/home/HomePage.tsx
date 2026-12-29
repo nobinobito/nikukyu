@@ -12,7 +12,7 @@ import {SalonGallerySection} from "@/components/common/SalonGallerySection/Salon
 import {FeaturesSection} from "@/features/home/sections/FeaturesSection/FeaturesSection";
 import {MobileGallerySection} from "@/features/home/sections/MobileGallerySection/MobileGallerySection";
 import {Footer} from "@/components/layout/Footer/Footer";
-import {OnlineStoreSection} from "@/features/home/sections/OnlineStoreSection/OnlineStoreSection";
+import {OnlineStoreSection} from "@/components/common/OnlineStoreSection/OnlineStoreSection";
 import {PaymentsSection} from "@/features/home/sections/PaymentsSection/PaymentsSection";
 import {ReservationGuideSection} from "@/features/home/sections/ReservationGuideSection/ReservationGuideSection";
 import {SalonInformationSection} from "@/features/home/sections/SalonInformationSection/SalonInformationSection";

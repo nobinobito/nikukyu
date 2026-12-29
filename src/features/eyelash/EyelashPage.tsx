@@ -11,7 +11,7 @@ import {SalonGallerySection} from "@/components/common/SalonGallerySection/Salon
 import {FeaturesSection} from "@/features/eyelash/sections/FeaturesSection/FeaturesSection";
 import {MobileGallerySection} from "@/features/eyelash/sections/MobileGallerySection/MobileGallerySection";
 import {Footer} from "@/components/layout/Footer/Footer";
-import {OnlineStoreSection} from "@/features/eyelash/sections/OnlineStoreSection/OnlineStoreSection";
+import {OnlineStoreSection} from "@/components/common/OnlineStoreSection/OnlineStoreSection";
 import {HairSalonSection} from "@/features/eyelash/sections/HairSalonSection/HairSalonSection";
 import {PaymentsSection} from "@/features/eyelash/sections/PaymentsSection/PaymentsSection";
 import {ReservationGuideSection} from "@/features/eyelash/sections/ReservationGuideSection/ReservationGuideSection";
