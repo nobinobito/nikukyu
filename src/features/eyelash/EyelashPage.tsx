@@ -7,6 +7,7 @@ import {MobileMenu} from "@/components/layout/MobileMenu/MobileMenu";
 import {HeroSection} from "@/features/eyelash/sections/HeroSection/HeroSection";
 import {AboutSection} from "@/features/eyelash/sections/AboutSection/AboutSection";
 import {ExperienceSection} from "@/features/eyelash/sections/ExperienceSection/ExperienceSection";
+import {SalonGallerySection} from "@/components/common/SalonGallerySection/SalonGallerySection";
 import {FeaturesSection} from "@/features/eyelash/sections/FeaturesSection/FeaturesSection";
 import {MobileGallerySection} from "@/features/eyelash/sections/MobileGallerySection/MobileGallerySection";
 import {Footer} from "@/components/layout/Footer/Footer";
@@ -39,6 +40,7 @@ export function EyelashPage() {
           <MobileGallerySection/>
           <FeaturesSection/>
           <ExperienceSection/>
+          <SalonGallerySection/>
           <MenuSection/>
           <StaffSection/>
           <SalonProductsSection/>

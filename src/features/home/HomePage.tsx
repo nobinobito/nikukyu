@@ -8,6 +8,7 @@ import {MobileMenu} from "@/components/layout/MobileMenu/MobileMenu";
 import {HeroSection} from "@/features/home/sections/HeroSection/HeroSection";
 import {AboutSection} from "@/features/home/sections/AboutSection/AboutSection";
 import {ExperienceSection} from "@/features/home/sections/ExperienceSection/ExperienceSection";
+import {SalonGallerySection} from "@/components/common/SalonGallerySection/SalonGallerySection";
 import {FeaturesSection} from "@/features/home/sections/FeaturesSection/FeaturesSection";
 import {MobileGallerySection} from "@/features/home/sections/MobileGallerySection/MobileGallerySection";
 import {Footer} from "@/components/layout/Footer/Footer";
@@ -34,6 +35,7 @@ export function HomePage() {
           <MobileGallerySection/>
           <FeaturesSection/>
           <ExperienceSection/>
+          <SalonGallerySection/>
           <MenuSection/>
           <SalonProductsSection/>
           <OnlineStoreSection/>
