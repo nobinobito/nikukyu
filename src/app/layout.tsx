@@ -3,20 +3,7 @@ import Script from "next/script";
 import { barlowCondensed, shirokuma } from "./fonts";
 import "./globals.css";
 import React from "react";
-import {
-  addressLocality,
-  addressRegion,
-  businessHolidayText,
-  businessHoursText,
-  ogImagePath,
-  postalCode,
-  reservationUrl,
-  siteDescription,
-  siteName,
-  siteTitle,
-  siteUrl,
-  streetAddress,
-} from "./siteMetadata";
+import { ogImagePath, siteDescription, siteName, siteTitle, siteUrl } from "./siteMetadata";
 
 const googleAnalyticsId = "G-7YSTDQF6ZF";
 const metaPixelId = "1863253464467871";
@@ -61,32 +48,6 @@ type RootLayoutProps = {
 };
 
 export default function RootLayout({ children }: RootLayoutProps) {
-  const localBusinessJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HairSalon",
-    name: siteName,
-    description: `${siteDescription} 営業時間 ${businessHoursText} / ${businessHolidayText}。`,
-    url: siteUrl.toString(),
-    image: new URL(ogImagePath, siteUrl).toString(),
-    address: {
-      "@type": "PostalAddress",
-      postalCode,
-      addressRegion,
-      addressLocality,
-      streetAddress,
-      addressCountry: "JP",
-    },
-    areaServed: {
-      "@type": "City",
-      name: "墨田区",
-    },
-    makesOffer: {
-      "@type": "Offer",
-      url: reservationUrl,
-      availability: "https://schema.org/InStock",
-    },
-  };
-
   return (
     <html lang="ja">
     <body
@@ -129,12 +90,6 @@ export default function RootLayout({ children }: RootLayoutProps) {
         src={`https://www.facebook.com/tr?id=${metaPixelId}&ev=PageView&noscript=1`}
       />
     </noscript>
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{
-        __html: JSON.stringify(localBusinessJsonLd),
-      }}
-    />
     {children}
     </body>
     </html>

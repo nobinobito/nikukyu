@@ -1,0 +1,174 @@
+.hero {
+    background: #ffffff;
+    padding: 0;
+    min-height: 100svh;
+}
+
+.inner {
+    position: relative;
+    width: min(100%, 393px);
+    min-height: max(852px, 100svh);
+    margin: 0 auto;
+}
+
+.logo {
+    position: absolute;
+    top: 58px;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    color: #bf5225;
+    font-family: var(--font-logo), sans-serif;
+    font-weight: 400;
+    line-height: 1;
+    text-align: center;
+}
+
+.logoSub {
+    display: block;
+    margin-bottom: 14px;
+    font-size: 18px;
+    line-height: 1;
+    letter-spacing: 0.2em;
+    padding-left: 0.46em;
+    white-space: nowrap;
+}
+
+.logoMain {
+    display: block;
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: 0.06em;
+    padding-left: 0.06em;
+    white-space: nowrap;
+}
+
+.visualArea {
+    position: absolute;
+    inset: 0;
+}
+
+.illustration {
+    position: absolute;
+    top: 164px;
+    left: 50%;
+    display: block;
+    width: 200px;
+    aspect-ratio: 863 / 1424;
+    transform: translateX(-50%);
+    height: auto;
+    object-fit: contain;
+}
+
+/* Figma node 592:2 (383px square) 内の「チョキ」配置 */
+.scissorSounds {
+    position: absolute;
+    top: 155px;
+    left: 50%;
+    width: 383px;
+    height: 383px;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.scissorSound {
+    position: absolute;
+    display: block;
+    margin: 0;
+    color: #bf5225;
+    font-family: var(--font-logo), sans-serif;
+    font-weight: 400;
+    line-height: 1;
+    white-space: nowrap;
+    opacity: 0;
+    filter: blur(1.5px);
+    transition: opacity 1050ms ease-in-out, filter 1050ms ease-in-out;
+}
+
+.scissorSound[data-visible="true"] {
+    opacity: 0.78;
+    filter: blur(0);
+}
+
+.soundLeftLower {
+    top: 95px;
+    left: 22px;
+    font-size: 24px;
+    transform: rotate(-15deg);
+}
+
+.soundLeftUpper {
+    top: 32px;
+    left: 65px;
+    font-size: 20px;
+    transform: rotate(-10deg);
+}
+
+.soundRightLower {
+    top: 129px;
+    left: 288px;
+    font-size: 24px;
+    transform: rotate(20deg);
+}
+
+.soundRightUpper {
+    top: 37px;
+    left: 287px;
+    font-size: 20px;
+    transform: rotate(20deg);
+}
+
+.copy {
+    position: absolute;
+    top: 548px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    margin: 0;
+    color: #bf5225;
+    font-size: 20px;
+    line-height: 1;
+    text-align: center;
+}
+
+.copy span {
+    display: block;
+}
+
+.copy span + span {
+    margin-top: 38px;
+}
+
+.scrollGuide {
+    position: absolute;
+    left: 50%;
+    bottom: 22px;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.scrollText {
+    color: #bf5225;
+    font-size: 16px;
+    letter-spacing: 0.08em;
+}
+
+.scrollLine {
+    display: block;
+    width: 1px;
+    height: 60px;
+    background: #bf5225;
+}
+
+@media (min-width: 768px) {
+    .hero {
+        min-height: auto;
+    }
+
+    .inner {
+        min-height: 852px;
+    }
+}

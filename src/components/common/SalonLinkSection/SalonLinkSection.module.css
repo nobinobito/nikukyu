@@ -1,0 +1,77 @@
+.section {
+    padding: 32px 20px;
+    background: #bf5225;
+    border-radius: 20px 20px 0 0;
+    color: #bf5225;
+    text-align: left;
+}
+
+.card {
+    padding: 22px 20px 34px;
+    background: #fff;
+    border-radius: 20px;
+}
+
+.heading {
+    margin: 0;
+    font: 400 32px/1 var(--font-heading-en), sans-serif;
+    letter-spacing: 0.12em;
+}
+
+.heading span {
+    font-size: 64px;
+}
+
+.tagline {
+    margin: 12px 0 0;
+    font-size: 12px;
+    line-height: 1.5;
+    letter-spacing: 0.12em;
+}
+
+.illustration {
+    display: block;
+    width: 116px;
+    height: auto;
+    margin: 40px auto 32px;
+}
+
+.body {
+    text-align: center;
+    color: #724533;
+    font-size: 15px;
+    line-height: 2;
+    letter-spacing: 0.08em;
+}
+
+.body p {
+    margin: 0;
+}
+
+.body p + p {
+    margin-top: 16px;
+}
+
+.link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: min(100%, 284px);
+    min-height: 60px;
+    margin: 32px auto 0;
+    border: 1px solid #bf5225;
+    border-radius: 999px;
+    background: #fff;
+    color: #bf5225;
+    font-size: 15px;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    transition: background-color 180ms ease, color 180ms ease;
+}
+
+.link:hover,
+.link:focus-visible {
+    background: #bf5225;
+    color: #fff;
+}

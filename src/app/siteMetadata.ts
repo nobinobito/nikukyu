@@ -12,3 +12,8 @@ export const postalCode = "130-0023";
 export const addressRegion = "東京都";
 export const addressLocality = "墨田区";
 export const streetAddress = "立川1-14-2 Y's Terrace 102";
+
+export const eyelashUrl = new URL("/eyelash", siteUrl).toString();
+export const eyelashTitle = "森下のマツエク・眉毛ケア hair salon にくきゅう｜貸し切りアイラッシュサロン";
+export const eyelashDescription =
+  "森下駅A5出口から徒歩約4分。美容室にくきゅうが、限られた日だけ1席の貸し切りアイラッシュサロンに。自まつ毛の状態や普段のメイクに合わせて、シングルラッシュのデザインをご提案します。眉毛のお手入れや足の爪まわりのフットケアも承ります。";
